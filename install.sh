@@ -1,6 +1,6 @@
 #!/bin/bash
 
-THEME_DIR="/usr/share/grub/themes/Asuka_grub_theme/"
+THEME_DIR="/usr/share/grub/themes/Asuka_grub_theme"
 DIR="$(cd "$(dirname "$0")" && pwd)"
 
 if [ "$EUID" -ne 0 ];  then
@@ -60,9 +60,9 @@ fi
 
 echo "Updating grub config file"
 
-if has_command update-grub; then
+if command -v update-grub; then
     update-grub
-elif has_command grub-mkconfig; then
+elif command -v grub-mkconfig; then
     grub-mkconfig -o /boot/grub/grub.cfg    
 fi
 
