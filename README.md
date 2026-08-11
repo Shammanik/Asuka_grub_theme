@@ -19,7 +19,7 @@ Script automatically copies files in `/usr/share/grub/themes/`, modifies `/etc/d
 
 **Pay attention.** Theme was created and tested only on Arch and Ubuntu. 
 
-If You have different distribution, change `install.sh` or report issue to the [issue](issues) page.
+If You have different distribution, change `install.sh` or report issue to the [issue](https://github.com/Shammanik/Asuka_grub_theme/issues) page.
 
 ## Screenshot
 ![preview](preview.jpg)
