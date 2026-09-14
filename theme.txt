@@ -19,7 +19,7 @@ terminal-border: "0"
   top = 30%
   width = 40%
   height = 40%
-  item_font = "Unifont Regular 16"
+  item_font = "JetBrains Mono Regular 20"
   item_color = "#f61000"
   selected_item_color = "#b81004"
   icon_width = 32
@@ -56,5 +56,5 @@ terminal-border: "0"
   id = "__timeout__"
   text = "Booting in %d seconds"
   color = "#f61000"
-  font = "Unifont Regular 16"
+  font = "JetBrains Mono Regular 14"
 }
