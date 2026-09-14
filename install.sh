@@ -1,7 +1,7 @@
 #!/bin/bash
 
 THEME_DIR="/usr/share/grub/themes/Asuka_grub_theme"
-DIR="$(cd "$(dirname "$0")" && pwd)"
+DIR="$(cd "$(dirname "$0")" && pwd)/asuka"
 
 if [ "$EUID" -ne 0 ];  then
 	echo "Please run script with sudo"
