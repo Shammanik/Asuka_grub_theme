@@ -36,9 +36,9 @@ fi
 
 # GRUB_BACKGROUND
 if grep "GRUB_BACKGROUND=" /etc/default/grub 2>&1 >/dev/null; then
-    sed -i "s|.*GRUB_BACKGROUND=.*|GRUB_BACKGROUND=\"${THEME_DIR}/background.jpg\"|" /etc/default/grub
+    sed -i "s|.*GRUB_BACKGROUND=.*|GRUB_BACKGROUND=\"${THEME_DIR}/background.png\"|" /etc/default/grub
 else
-    echo "GRUB_BACKGROUND=\"${THEME_DIR}/background.jpg\"" >> /etc/default/grub
+    echo "GRUB_BACKGROUND=\"${THEME_DIR}/background.png\"" >> /etc/default/grub
 fi
 
 # GRUB_GFXMODE

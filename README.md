@@ -6,15 +6,15 @@
 
 ## Installation
 Clone the repository:
-```
+```bash
 git clone https://github.com/Shammanik/Asuka_grub_theme.git
 ```
 Go to the directory:
-```
+```bash
 cd Asuka_grub_theme/
 ```
 Run the installation script with sudo:
-```
+```bash
 sudo ./install.sh
 ```
 
@@ -22,27 +22,27 @@ Script automatically copies files in `/usr/share/grub/themes/`, modifies `/etc/d
 
 ## Manual Installation
 Clone the repository:
-```
+```bash
 git clone https://github.com/Shammanik/Asuka_grub_theme.git
 ```
 Go to the directory:
-```
+```bash
 cd Asuka_grub_theme/asuka
 ```
 Make directory and copy files:
-```
-mkdir -p /usr/share/grub/themes/Asuka_grib-theme && cp * /usr/share/grub/themes/Asuka_grib-theme
+```bash
+mkdir -p /usr/share/grub/themes/Asuka_grub-theme && cp * /usr/share/grub/themes/Asuka_grub-theme
 ```
 Check `/etc/default/grub` for correctness:
-```
-GRUB_THEME=\"${THEME_DIR}/theme.txt
-GRUB_BACKGROUND=\"${THEME_DIR}/background.jpg
+```bash
+GRUB_THEME="/usr/share/grub/themes/Asuka_grub_theme/theme.txt
+GRUB_BACKGROUND="/usr/share/grub/themes/Asuka_grub_theme/background.jpg
 GRUB_GFXMODE=1920x1080,auto
 #GRUB_TERMINAL=console
 #GRUB_TERMINAL_OUTPUT=console
 ```
 After all update grub:
-```
+```bash
 # for ubuntu
 sudo update-grub
 # for arch
