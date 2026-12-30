@@ -31,12 +31,12 @@ cd Asuka_grub_theme/asuka
 ```
 Make directory and copy files:
 ```bash
-mkdir -p /usr/share/grub/themes/Asuka_grub-theme && cp * /usr/share/grub/themes/Asuka_grub-theme
+mkdir -p /usr/share/grub/themes/Asuka_grub_theme && cp * /usr/share/grub/themes/Asuka_grub_theme
 ```
 Check `/etc/default/grub` for correctness:
 ```bash
-GRUB_THEME="/usr/share/grub/themes/Asuka_grub_theme/theme.txt
-GRUB_BACKGROUND="/usr/share/grub/themes/Asuka_grub_theme/background.jpg
+GRUB_THEME="/usr/share/grub/themes/Asuka_grub_theme/theme.txt"
+GRUB_BACKGROUND="/usr/share/grub/themes/Asuka_grub_theme/background.jpg"
 GRUB_GFXMODE=1920x1080,auto
 #GRUB_TERMINAL=console
 #GRUB_TERMINAL_OUTPUT=console
@@ -46,7 +46,7 @@ After all update grub:
 # for ubuntu
 sudo update-grub
 # for arch
-grub-mkconfig -o /boot/grub/grub.cfg
+sudo grub-mkconfig -o /boot/grub/grub.cfg
 ```
 If you use another distribution use Your command, that update grub
 
